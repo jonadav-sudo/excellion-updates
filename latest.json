@@ -1,0 +1,27 @@
+{
+  "version": "1.1.0",
+  "releasedAt": "2026-12-16T21:34:01.549Z",
+  "notes": [
+    "Added Check for Updates via GitHub",
+    "New navy Blueprint Frame (H) app icon",
+    "Accessibility / Bedienungshilfen text size setting"
+  ],
+  "files": {
+    "win11": {
+      "url": "https://github.com/jonadav-sudo/excellion-updates/releases/download/v1.1.0/Excellion-Setup-1.1.0-win11-x64.exe",
+      "sha256": "3f4972d8fa2ed526ca637d7aa146ee980a4c3876a90b44b87633064fcadf4f9a",
+      "size": 113798946
+    },
+    "legacy": {
+      "url": "https://github.com/jonadav-sudo/excellion-updates/releases/download/v1.1.0/Excellion-Setup-1.1.0-legacy-win7-10-ia32.exe",
+      "sha256": "7821b52b18b64e58dd753b70cf456b9f42fbb666cfa8c82139e90d3cc67142b6",
+      "size": 66371358
+    },
+    "android": {
+      "url": "https://github.com/jonadav-sudo/excellion-updates/releases/download/v1.1.0/Excellion-1.1.0-android.apk",
+      "sha256": "f9a6b93c5727ef2713c486c8bea8eae797da6b416e71324b6d226c282dce65a7",
+      "size": 5640428,
+      "versionCode": 2
+    }
+  }
+}
