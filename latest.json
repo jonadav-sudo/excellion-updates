@@ -1,28 +1,28 @@
 {
-  "version": "1.3.0",
-  "releasedAt": "2026-12-17T18:23:58.232Z",
+  "version": "1.3.1",
+  "releasedAt": "2026-12-17T20:20:55.039Z",
   "notes": [
-    "Excel-style fill handle: drag the small square at the bottom-right corner of a cell or range selection with the mouse or touch to copy formulas (relative references shift like Excel), values and styles over neighbouring cells in any direction; multi-cell selections repeat as a pattern and undo works",
-    "German Excel formula names: in German mode all 492 functions are shown and accepted like in German Excel — e.g. =HEUTE(), =SUMME(A1;B2), =WENN(A1>0;\"Ja\";\"Nein\") and =SVERWEIS(...), including WAHR/FALSCH and semicolon separators",
-    "Autocomplete suggestions, parameter hints, the Function Browser, Show Formulas and Evaluate Formula use the German names in German mode; formulas stay stored in standard English for XLSX compatibility and switch display automatically with the language",
-    "Touch fill handle dragging works on phones/tablets; verified with desktop and mobile E2E tests"
+    "Layout and design pass for phones, tablets and Windows: fixed landscape-phone and small 320×480 layouts so the grid stays usable, compact header/ribbon chrome on short screens, the chart dock no longer squeezes out the grid on short screens, and single charts use the full chart width with a clean legend on narrow screens",
+    "Fixed the Settings drawer so it is inset evenly on phones/tablets, compacted the mobile Backstage rail (brand + Options/Close on one row, scrollable nav), switched tablet template galleries to three readable columns and removed truncation from template and Function Browser descriptions",
+    "Function Browser and Format Cells dialogs fit landscape phones with visible buttons, the Find & Replace panel sits below the formula bar and fits 320px phones, and narrow context submenus drill down cleanly over the parent menu",
+    "Windows: Home ribbon fits a 1366px laptop screen in two compact rows without horizontal scrolling, German Home/Formulas ribbons stay two compact rows, and desktop dialogs/menus were rechecked"
   ],
   "files": {
     "win11": {
-      "url": "https://github.com/jonadav-sudo/excellion-updates/releases/download/v1.3.0/Excellion-Setup-1.3.0-win11-x64.exe",
-      "sha256": "feb804a58e51615b7ceb1f8c01b1101128bb57633fa0ecb0199281117a4da40a",
-      "size": 113885985
+      "url": "https://github.com/jonadav-sudo/excellion-updates/releases/download/v1.3.1/Excellion-Setup-1.3.1-win11-x64.exe",
+      "sha256": "5298282ea26acd31f1569c00e4a02a6e6d2ce4890cd6c5a895e63b00c3bae2c1",
+      "size": 113886883
     },
     "legacy": {
-      "url": "https://github.com/jonadav-sudo/excellion-updates/releases/download/v1.3.0/Excellion-Setup-1.3.0-legacy-win7-10-ia32.exe",
-      "sha256": "6692af1ca62c07ed30d115fb8bbe71f234b73f4da391409948e717289c9a33ec",
-      "size": 66458481
+      "url": "https://github.com/jonadav-sudo/excellion-updates/releases/download/v1.3.1/Excellion-Setup-1.3.1-legacy-win7-10-ia32.exe",
+      "sha256": "a890f3c2ccca6ba4df7e7723349a13e24fadbfd93c7976e557819a1f57f2a09e",
+      "size": 66459203
     },
     "android": {
-      "url": "https://github.com/jonadav-sudo/excellion-updates/releases/download/v1.3.0/Excellion-1.3.0-android.apk",
-      "sha256": "bb7b7f44f9e6ccc521a98596097f7b95776cbe0c0bee3d2521dfd353d44ba29b",
-      "size": 5747900,
-      "versionCode": 12
+      "url": "https://github.com/jonadav-sudo/excellion-updates/releases/download/v1.3.1/Excellion-1.3.1-android.apk",
+      "sha256": "02d1cc0ee9b408371321c1978b5bc216cde0ef9dbcc6fc1d4ac08b57fd66e965",
+      "size": 5748800,
+      "versionCode": 13
     }
   }
 }
