@@ -1,27 +1,27 @@
 {
-  "version": "1.1.4",
-  "releasedAt": "2026-12-17T08:28:09.210Z",
+  "version": "1.1.5",
+  "releasedAt": "2026-12-17T12:24:53.042Z",
   "notes": [
-    "Cleaner flat Excel-style top bar aligned with the ribbon — removed the rounded quick-access box on Studio Minimal and hidden mobile ribbon scrollbars",
-    "Added the remaining offline Excel calculation functions (492 total): PRICE, YIELD, DURATION, MDURATION, COUPDAYBS/DAYS/DAYSNC/NCD/NUM/PCD, ACCRINT, AMORDEGRC, AMORLINC, ODDFPRICE/ODDFYIELD/ODDLPRICE/ODDLYIELD, FORECAST.ETS/CONFINT/SEASONALITY/STAT, GROUPBY, PIVOTBY",
-    "Only external OLAP/web functions (CUBE*, WEBSERVICE, FILTERXML, STOCKHISTORY, IMAGE, RTD, GETPIVOTDATA) remain excluded from the offline build"
+    "Removed the Liquid Glass interface style — Studio Minimal and Sonoma remain, and saved Liquid Glass settings migrate to Studio Minimal automatically",
+    "New opt-in automatic update installer: Settings → Updates → \"Install updates automatically\" checks GitHub when Excellion starts, downloads the update, verifies its SHA-256 and starts the installer (Windows launches the installer and closes Excellion; Android opens the system install prompt)",
+    "Automatic updates can be switched on or off at any time; it is off by default and works on Windows and Android"
   ],
   "files": {
     "win11": {
-      "url": "https://github.com/jonadav-sudo/excellion-updates/releases/download/v1.1.4/Excellion-Setup-1.1.4-win11-x64.exe",
-      "sha256": "b589b282043ac07e9c15c5e6ca8de0ccb3358b736691139719f7af9563e7fa1e",
-      "size": 113823809
+      "url": "https://github.com/jonadav-sudo/excellion-updates/releases/download/v1.1.5/Excellion-Setup-1.1.5-win11-x64.exe",
+      "sha256": "d89311d058293f582ebf8a74197fbfbf15582da7256c735e51774050947b3273",
+      "size": 113823435
     },
     "legacy": {
-      "url": "https://github.com/jonadav-sudo/excellion-updates/releases/download/v1.1.4/Excellion-Setup-1.1.4-legacy-win7-10-ia32.exe",
-      "sha256": "8351569041270f4d016d944764db81c13e3d98f33e8abb5b7b3b58d0defffe92",
-      "size": 66396093
+      "url": "https://github.com/jonadav-sudo/excellion-updates/releases/download/v1.1.5/Excellion-Setup-1.1.5-legacy-win7-10-ia32.exe",
+      "sha256": "a17bde0e64764e641535cae6a220084f74c3804870a9c2cbada8a669cad326e9",
+      "size": 66395821
     },
     "android": {
-      "url": "https://github.com/jonadav-sudo/excellion-updates/releases/download/v1.1.4/Excellion-1.1.4-android.apk",
-      "sha256": "3f1d1fff32bb56dcddc24e4cbafb88ab1bb78f32005726a886414db4fc18de89",
-      "size": 5670528,
-      "versionCode": 6
+      "url": "https://github.com/jonadav-sudo/excellion-updates/releases/download/v1.1.5/Excellion-1.1.5-android.apk",
+      "sha256": "10c9fb8f54af4004f4df7bc737f11d75deddd512083878b7b8bd11082c260af0",
+      "size": 5670064,
+      "versionCode": 7
     }
   }
 }
