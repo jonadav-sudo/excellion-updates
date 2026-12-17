@@ -1,3 +1,3 @@
-8bd84b2b951e3257087df287dc0fa0853401cc61d9f3647ebf9a645a48432752  Excellion-Setup-1.1.1-win11-x64.exe
-ef268c969c567ba6cea59ef098deb348bbefa9134fb4fd93e4f8ecd0e0fbcd89  Excellion-Setup-1.1.1-legacy-win7-10-ia32.exe
-ac32c6ffc6356fe97d2203797d1d367a3b773715dcd7161a6dc45d4e0f7d7a75  Excellion-1.1.1-android.apk
+a185c29648bbdf68f010eaffdaff491999ce9fdafb5716afb464d1e78f132332  Excellion-Setup-1.1.2-win11-x64.exe
+75fa702468ad8210b9869924f06c3a599276c7d9062029459b6ad539089f21d1  Excellion-Setup-1.1.2-legacy-win7-10-ia32.exe
+aaaf9b6c30fddb2cd2ea4e810a0fbc545558c603200bc333e6e792ad5e7581de  Excellion-1.1.2-android.apk
