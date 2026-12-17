@@ -1,29 +1,30 @@
 {
-  "version": "1.1.8",
-  "releasedAt": "2026-12-17T15:20:01.142Z",
+  "version": "1.2.0",
+  "releasedAt": "2026-12-17T16:57:33.017Z",
   "notes": [
-    "Excel-style currency and number formats: Euro (€) plus 40 common currencies (US Dollar, British Pound, Japanese Yen, Swiss Franc, Chinese Yuan, Indian Rupee and more), accounting formats with parentheses and red negatives, and typing currency amounts such as €1.234,50 or $1,234.50 is recognised as a number",
-    "Excel-like formula assistance: typing =SU suggests matching functions (SUM, SUMIF, SUMIFS, SUMPRODUCT…) with descriptions and parameter hints, selectable by keyboard (arrows, Tab/Enter, Esc) or tap; click or drag cells while editing a formula to insert references like B1 or B2:B5 in the cell editor and the formula bar",
-    "Three new templates with Euro currency formatting: Dividend Tracker (shares, dividends, payouts, yield on cost and dividend income), Savings Goal Tracker and Subscription Tracker – fully translated into German and Spanish",
-    "Function Browser now shows signatures and localized descriptions for all 492 functions",
-    "Settings shows a clear local-data notice (\"Your data stays on this device\") and Android Settings now always scrolls fully to the bottom on every screen size"
+    "Excel-style context menus for cells, rows, columns and sheet tabs: right-click on Windows or long-press on touch for Cut, Copy, Paste Special, Insert, Delete, Clear Contents/Formats, Hide/Unhide, Row Height, Column Width, Rename, Duplicate, Move, Tab Color, Protect Sheet and Format Cells",
+    "Expanded Excel-like ribbon across Home, Insert, Draw, Page Layout, Formulas, Data, Review, View, Automate and Help: Format Painter, font family and size, vertical alignment, Wrap Text, Merge & Center, Conditional Formatting, Cell Styles, number decimals, Insert/Delete/Format menus, Fill, Go To, Trace Precedents/Dependents, Evaluate Formula, Remove Duplicates, Text to Columns, Sheet/Workbook protection, Zoom to Selection, Formula Bar toggle and local Automation Templates",
+    "Hidden rows and columns, wrap text, vertical alignment, merged cells, conditional formatting highlights, sheet tab colors, sheet protection and sheet hiding/unhiding; Excel-only cloud, PivotTable, picture, shape, icon, filter, data validation and Office Scripts/Power Automate items are shown disabled with an explanation",
+    "Windows in-app updates are now silent and automatic: clicking Download & install (or having Install updates automatically switched on) runs the installer in the background, updates Excellion in place without the setup wizard, keeps your data and shortcuts, and restarts Excellion automatically",
+    "Clearer update status (\"Installing update… Excellion will restart automatically.\"), updated automatic-update description, and all new menus, dialogs and ribbon labels translated into English, German and Spanish",
+    "One-time note: updating from 1.1.8 to 1.2.0 still uses the 1.1.8 updater once; after installing 1.2.0, all future updates install silently and relaunch automatically. Enable Settings → Updates → Install updates automatically to receive them hands-free."
   ],
   "files": {
     "win11": {
-      "url": "https://github.com/jonadav-sudo/excellion-updates/releases/download/v1.1.8/Excellion-Setup-1.1.8-win11-x64.exe",
-      "sha256": "7b3888b360b3c529ecd7bcd61ac13010b59ba634c38e3e78de2baa74286cecb9",
-      "size": 113853636
+      "url": "https://github.com/jonadav-sudo/excellion-updates/releases/download/v1.2.0/Excellion-Setup-1.2.0-win11-x64.exe",
+      "sha256": "fc69b182a37972663dc5db2f1bb234bd5736e816b4baf3a30f3325814a3c322b",
+      "size": 113878558
     },
     "legacy": {
-      "url": "https://github.com/jonadav-sudo/excellion-updates/releases/download/v1.1.8/Excellion-Setup-1.1.8-legacy-win7-10-ia32.exe",
-      "sha256": "0a3e3e20e0be463e8ff67113bd9acef55f9449c6a3bc01b5cc50c6e3587c0e77",
-      "size": 66426117
+      "url": "https://github.com/jonadav-sudo/excellion-updates/releases/download/v1.2.0/Excellion-Setup-1.2.0-legacy-win7-10-ia32.exe",
+      "sha256": "5055e6bf9a77a243441940e86b908c9fc363bff174631d25fad91062a0b1213c",
+      "size": 66450846
     },
     "android": {
-      "url": "https://github.com/jonadav-sudo/excellion-updates/releases/download/v1.1.8/Excellion-1.1.8-android.apk",
-      "sha256": "ed3ad2e3624dd8ccbfc438f1cda7ea435c309a6b6d0dc03c744aa893d64fefce",
-      "size": 5708268,
-      "versionCode": 10
+      "url": "https://github.com/jonadav-sudo/excellion-updates/releases/download/v1.2.0/Excellion-1.2.0-android.apk",
+      "sha256": "dfd9a64835639afde838b767b971b7d1f8c5c2badfd94bbd2da48459e4973f29",
+      "size": 5740404,
+      "versionCode": 11
     }
   }
 }
