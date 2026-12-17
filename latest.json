@@ -1,27 +1,28 @@
 {
-  "version": "1.1.2",
-  "releasedAt": "2026-12-17T07:16:12.233Z",
+  "version": "1.1.3",
+  "releasedAt": "2026-12-17T07:47:47.166Z",
   "notes": [
-    "Windows opens maximized to fill the screen — F11 still toggles fullscreen",
-    "456 Excel functions (up from 291): dynamic arrays and spilling, LET/LAMBDA/MAP/REDUCE/SCAN/BYROW/BYCOL/MAKEARRAY, database functions, modern distributions and tests, complex IM* functions, CONVERT, Bessel functions, compatibility aliases and more",
-    "Dynamic arrays spill results into neighbouring cells and report #SPILL! when blocked"
+    "New Windows 11 / Excel-inspired look: Studio Minimal + Excel green default, green title bar and File tab, flat Office ribbon, neutral Office palette; existing default installs migrate automatically",
+    "13 more Excel functions (469 total): LINEST, LOGEST, TREND, GROWTH, PERCENTOF, DISC, INTRATE, RECEIVED, PRICEDISC, YIELDDISC, ACCRINTM, PRICEMAT, YIELDMAT",
+    "Mobile / tablet pass: touch-friendly targets, scrollable ribbon and toolbar, phone and tablet E2E tests, refreshed Android APK",
+    "All UI strings, categories and template content localized in English, German and Spanish"
   ],
   "files": {
     "win11": {
-      "url": "https://github.com/jonadav-sudo/excellion-updates/releases/download/v1.1.2/Excellion-Setup-1.1.2-win11-x64.exe",
-      "sha256": "a185c29648bbdf68f010eaffdaff491999ce9fdafb5716afb464d1e78f132332",
-      "size": 113820391
+      "url": "https://github.com/jonadav-sudo/excellion-updates/releases/download/v1.1.3/Excellion-Setup-1.1.3-win11-x64.exe",
+      "sha256": "b2765e01c96d0b83a0f6e981b6aed5a9abcc03ec4abc305d58e79cd8b589377c",
+      "size": 113821389
     },
     "legacy": {
-      "url": "https://github.com/jonadav-sudo/excellion-updates/releases/download/v1.1.2/Excellion-Setup-1.1.2-legacy-win7-10-ia32.exe",
-      "sha256": "75fa702468ad8210b9869924f06c3a599276c7d9062029459b6ad539089f21d1",
-      "size": 66392727
+      "url": "https://github.com/jonadav-sudo/excellion-updates/releases/download/v1.1.3/Excellion-Setup-1.1.3-legacy-win7-10-ia32.exe",
+      "sha256": "935f50df5e4eded13ae1786cbb4c52d8695643eb57c3e7fb0250b6fac29169b9",
+      "size": 66393849
     },
     "android": {
-      "url": "https://github.com/jonadav-sudo/excellion-updates/releases/download/v1.1.2/Excellion-1.1.2-android.apk",
-      "sha256": "aaaf9b6c30fddb2cd2ea4e810a0fbc545558c603200bc333e6e792ad5e7581de",
-      "size": 5666316,
-      "versionCode": 4
+      "url": "https://github.com/jonadav-sudo/excellion-updates/releases/download/v1.1.3/Excellion-1.1.3-android.apk",
+      "sha256": "e5d0b8fba98a0fb3932c62ede5bd0375cf42c46535943aadf5a83f2306f3a8d1",
+      "size": 5668160,
+      "versionCode": 5
     }
   }
 }
