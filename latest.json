@@ -1,30 +1,28 @@
 {
-  "version": "1.2.0",
-  "releasedAt": "2026-12-17T16:57:33.017Z",
+  "version": "1.3.0",
+  "releasedAt": "2026-12-17T18:23:58.232Z",
   "notes": [
-    "Excel-style context menus for cells, rows, columns and sheet tabs: right-click on Windows or long-press on touch for Cut, Copy, Paste Special, Insert, Delete, Clear Contents/Formats, Hide/Unhide, Row Height, Column Width, Rename, Duplicate, Move, Tab Color, Protect Sheet and Format Cells",
-    "Expanded Excel-like ribbon across Home, Insert, Draw, Page Layout, Formulas, Data, Review, View, Automate and Help: Format Painter, font family and size, vertical alignment, Wrap Text, Merge & Center, Conditional Formatting, Cell Styles, number decimals, Insert/Delete/Format menus, Fill, Go To, Trace Precedents/Dependents, Evaluate Formula, Remove Duplicates, Text to Columns, Sheet/Workbook protection, Zoom to Selection, Formula Bar toggle and local Automation Templates",
-    "Hidden rows and columns, wrap text, vertical alignment, merged cells, conditional formatting highlights, sheet tab colors, sheet protection and sheet hiding/unhiding; Excel-only cloud, PivotTable, picture, shape, icon, filter, data validation and Office Scripts/Power Automate items are shown disabled with an explanation",
-    "Windows in-app updates are now silent and automatic: clicking Download & install (or having Install updates automatically switched on) runs the installer in the background, updates Excellion in place without the setup wizard, keeps your data and shortcuts, and restarts Excellion automatically",
-    "Clearer update status (\"Installing update… Excellion will restart automatically.\"), updated automatic-update description, and all new menus, dialogs and ribbon labels translated into English, German and Spanish",
-    "One-time note: updating from 1.1.8 to 1.2.0 still uses the 1.1.8 updater once; after installing 1.2.0, all future updates install silently and relaunch automatically. Enable Settings → Updates → Install updates automatically to receive them hands-free."
+    "Excel-style fill handle: drag the small square at the bottom-right corner of a cell or range selection with the mouse or touch to copy formulas (relative references shift like Excel), values and styles over neighbouring cells in any direction; multi-cell selections repeat as a pattern and undo works",
+    "German Excel formula names: in German mode all 492 functions are shown and accepted like in German Excel — e.g. =HEUTE(), =SUMME(A1;B2), =WENN(A1>0;\"Ja\";\"Nein\") and =SVERWEIS(...), including WAHR/FALSCH and semicolon separators",
+    "Autocomplete suggestions, parameter hints, the Function Browser, Show Formulas and Evaluate Formula use the German names in German mode; formulas stay stored in standard English for XLSX compatibility and switch display automatically with the language",
+    "Touch fill handle dragging works on phones/tablets; verified with desktop and mobile E2E tests"
   ],
   "files": {
     "win11": {
-      "url": "https://github.com/jonadav-sudo/excellion-updates/releases/download/v1.2.0/Excellion-Setup-1.2.0-win11-x64.exe",
-      "sha256": "fc69b182a37972663dc5db2f1bb234bd5736e816b4baf3a30f3325814a3c322b",
-      "size": 113878558
+      "url": "https://github.com/jonadav-sudo/excellion-updates/releases/download/v1.3.0/Excellion-Setup-1.3.0-win11-x64.exe",
+      "sha256": "feb804a58e51615b7ceb1f8c01b1101128bb57633fa0ecb0199281117a4da40a",
+      "size": 113885985
     },
     "legacy": {
-      "url": "https://github.com/jonadav-sudo/excellion-updates/releases/download/v1.2.0/Excellion-Setup-1.2.0-legacy-win7-10-ia32.exe",
-      "sha256": "5055e6bf9a77a243441940e86b908c9fc363bff174631d25fad91062a0b1213c",
-      "size": 66450846
+      "url": "https://github.com/jonadav-sudo/excellion-updates/releases/download/v1.3.0/Excellion-Setup-1.3.0-legacy-win7-10-ia32.exe",
+      "sha256": "6692af1ca62c07ed30d115fb8bbe71f234b73f4da391409948e717289c9a33ec",
+      "size": 66458481
     },
     "android": {
-      "url": "https://github.com/jonadav-sudo/excellion-updates/releases/download/v1.2.0/Excellion-1.2.0-android.apk",
-      "sha256": "dfd9a64835639afde838b767b971b7d1f8c5c2badfd94bbd2da48459e4973f29",
-      "size": 5740404,
-      "versionCode": 11
+      "url": "https://github.com/jonadav-sudo/excellion-updates/releases/download/v1.3.0/Excellion-1.3.0-android.apk",
+      "sha256": "bb7b7f44f9e6ccc521a98596097f7b95776cbe0c0bee3d2521dfd353d44ba29b",
+      "size": 5747900,
+      "versionCode": 12
     }
   }
 }
