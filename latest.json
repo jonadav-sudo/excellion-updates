@@ -1,27 +1,27 @@
 {
-  "version": "1.1.5",
-  "releasedAt": "2026-12-17T12:24:53.042Z",
+  "version": "1.1.6",
+  "releasedAt": "2026-12-17T13:24:16.216Z",
   "notes": [
-    "Removed the Liquid Glass interface style — Studio Minimal and Sonoma remain, and saved Liquid Glass settings migrate to Studio Minimal automatically",
-    "New opt-in automatic update installer: Settings → Updates → \"Install updates automatically\" checks GitHub when Excellion starts, downloads the update, verifies its SHA-256 and starts the installer (Windows launches the installer and closes Excellion; Android opens the system install prompt)",
-    "Automatic updates can be switched on or off at any time; it is off by default and works on Windows and Android"
+    "Android fixes: tapping the selected cell again opens the editor reliably and the soft keyboard no longer cancels typing; the edited cell stays visible above the keyboard",
+    "Pinch-to-zoom is now enabled in the Android app",
+    "New Delete Row and Delete Column commands (also in the row/column action bar on touch) that shift cells, formulas, merges, sizes and chart references, with undo support"
   ],
   "files": {
     "win11": {
-      "url": "https://github.com/jonadav-sudo/excellion-updates/releases/download/v1.1.5/Excellion-Setup-1.1.5-win11-x64.exe",
-      "sha256": "d89311d058293f582ebf8a74197fbfbf15582da7256c735e51774050947b3273",
-      "size": 113823435
+      "url": "https://github.com/jonadav-sudo/excellion-updates/releases/download/v1.1.6/Excellion-Setup-1.1.6-win11-x64.exe",
+      "sha256": "48852459356d261a094c33ea67abe87576ea95d2492545d92f5e7bea4521ad25",
+      "size": 113824653
     },
     "legacy": {
-      "url": "https://github.com/jonadav-sudo/excellion-updates/releases/download/v1.1.5/Excellion-Setup-1.1.5-legacy-win7-10-ia32.exe",
-      "sha256": "a17bde0e64764e641535cae6a220084f74c3804870a9c2cbada8a669cad326e9",
-      "size": 66395821
+      "url": "https://github.com/jonadav-sudo/excellion-updates/releases/download/v1.1.6/Excellion-Setup-1.1.6-legacy-win7-10-ia32.exe",
+      "sha256": "d83c5812b9848510a0d050c8f6f586f85b042d753f4fee61cd3ae1476fff62a7",
+      "size": 66397135
     },
     "android": {
-      "url": "https://github.com/jonadav-sudo/excellion-updates/releases/download/v1.1.5/Excellion-1.1.5-android.apk",
-      "sha256": "10c9fb8f54af4004f4df7bc737f11d75deddd512083878b7b8bd11082c260af0",
-      "size": 5670064,
-      "versionCode": 7
+      "url": "https://github.com/jonadav-sudo/excellion-updates/releases/download/v1.1.6/Excellion-1.1.6-android.apk",
+      "sha256": "bbcdc4cc8e6816aa5b637657fc38e3f36da505410a184789652b415b7e7f024c",
+      "size": 5671632,
+      "versionCode": 8
     }
   }
 }
