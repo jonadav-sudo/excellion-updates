@@ -1,27 +1,28 @@
 {
-  "version": "1.1.0",
-  "releasedAt": "2026-12-16T21:34:01.549Z",
+  "version": "1.1.1",
+  "releasedAt": "2026-12-17T06:40:42.740Z",
   "notes": [
-    "Added Check for Updates via GitHub",
-    "New navy Blueprint Frame (H) app icon",
-    "Accessibility / Bedienungshilfen text size setting"
+    "All 13 spreadsheet templates fully translated in German and Spanish",
+    "Windows opens fullscreen — press F11 to toggle fullscreen",
+    "F4 toggles absolute/relative references; added Excel navigation shortcuts (Ctrl+Arrow, Home, Ctrl+Home, PageUp/PageDown, Shift+Space, Ctrl+Space, Alt+=)",
+    "Function library expanded from 219 to 291 Excel functions"
   ],
   "files": {
     "win11": {
-      "url": "https://github.com/jonadav-sudo/excellion-updates/releases/download/v1.1.0/Excellion-Setup-1.1.0-win11-x64.exe",
-      "sha256": "3f4972d8fa2ed526ca637d7aa146ee980a4c3876a90b44b87633064fcadf4f9a",
-      "size": 113798946
+      "url": "https://github.com/jonadav-sudo/excellion-updates/releases/download/v1.1.1/Excellion-Setup-1.1.1-win11-x64.exe",
+      "sha256": "8bd84b2b951e3257087df287dc0fa0853401cc61d9f3647ebf9a645a48432752",
+      "size": 113810757
     },
     "legacy": {
-      "url": "https://github.com/jonadav-sudo/excellion-updates/releases/download/v1.1.0/Excellion-Setup-1.1.0-legacy-win7-10-ia32.exe",
-      "sha256": "7821b52b18b64e58dd753b70cf456b9f42fbb666cfa8c82139e90d3cc67142b6",
-      "size": 66371358
+      "url": "https://github.com/jonadav-sudo/excellion-updates/releases/download/v1.1.1/Excellion-Setup-1.1.1-legacy-win7-10-ia32.exe",
+      "sha256": "ef268c969c567ba6cea59ef098deb348bbefa9134fb4fd93e4f8ecd0e0fbcd89",
+      "size": 66383090
     },
     "android": {
-      "url": "https://github.com/jonadav-sudo/excellion-updates/releases/download/v1.1.0/Excellion-1.1.0-android.apk",
-      "sha256": "f9a6b93c5727ef2713c486c8bea8eae797da6b416e71324b6d226c282dce65a7",
-      "size": 5640428,
-      "versionCode": 2
+      "url": "https://github.com/jonadav-sudo/excellion-updates/releases/download/v1.1.1/Excellion-1.1.1-android.apk",
+      "sha256": "ac32c6ffc6356fe97d2203797d1d367a3b773715dcd7161a6dc45d4e0f7d7a75",
+      "size": 5654172,
+      "versionCode": 3
     }
   }
 }
